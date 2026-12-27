@@ -66,7 +66,7 @@ sakura-desktop-doll/
 
 ```powershell
 # 1. Clone the repository
-git clone [https://github.com/abhisheknishad23/Screen-Doll.git](https://github.com/abhisheknishad23/Screen-Doll.git)
+git clone https://github.com/abhisheknishad23/Screen-Doll.git
 cd Screen-Doll
 
 # 2. Create & activate virtual environment
