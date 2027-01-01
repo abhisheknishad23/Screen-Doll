@@ -1,1 +1,10 @@
-petenv/
+venv/
+petvenv/
+__pycache__/
+*.pyc
+build/
+dist/
+*.spec
+.sakura_event.json
+settings.json
+todos.json
